@@ -34,7 +34,7 @@ import (
 )
 
 func main() {
-  app, err := server.New(nil, server.ServerOptions{
+  app, err := server.New(nil, server.Options{
     AppName: "Simple web app",
   })
   if err != nil {
@@ -57,6 +57,7 @@ When using Azugo [server package](https://pkg.go.dev/azugo.io/azugo/server) it i
 * Request logging
 * Prometheus metrics
 * CORS headers based on configuration
+* Optional global request rate limiting based on configuration
 
 To see how to get started follow this guide: {{< docs/link "getting-started.md" >}}.
 

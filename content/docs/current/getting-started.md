@@ -118,7 +118,7 @@ and it takes care of all the other things for you`,
 }
 
 func runWeb(cmd *cobra.Command, args []string) error {
-  app, err := server.New(cmd, server.ServerOptions{
+  app, err := server.New(cmd, server.Options{
     AppName:       "Example application",
     AppVer:        Version,
   })
@@ -165,13 +165,13 @@ SET SERVER_URLS=http://localhost:3000/
 * Now project can be started and accessed on address http://localhost:3000/
 
 ```sh
-go run cmd/server/*.go
+go run ./cmd/server
 ```
 
 Output will look something like:
 
 ```console
-❯ go run cmd/server/*.go
+❯ go run ./cmd/server
 2022-08-18T14:24:55.916+0300    INFO    azugo@v0.0.0-20220705105615-c3579be99ebb/app.go:225     Starting Example application 0.0.1-dev...       {"service.name": "Example application", "service.version": "0.0.1-dev", "service.environment": "development"}
 2022-08-18T14:24:55.916+0300    INFO    azugo@v0.0.0-20220705105615-c3579be99ebb/app.go:253     Listening on http://localhost:3000/...  {"service.name": "Example application", "service.version": "0.0.1-dev", "service.environment": "development"}
 ```

@@ -1,5 +1,5 @@
 ---
-slug: "auth"
+slug: "opentelemetry"
 title: "Azugo OpenTelemetry"
 weight: 15
 draft: false

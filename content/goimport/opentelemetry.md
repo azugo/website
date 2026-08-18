@@ -8,7 +8,7 @@ gosource: "azugo.io/opentelemetry https://github.com/azugo/opentelemetry https:/
 searchHidden: true
 ---
 
-This is the URL of the import path for [Azugo OpenTelemetry](http://github.com/azugo/opentelemetry), an
+This is the URL of the import path for [Azugo OpenTelemetry](https://github.com/azugo/opentelemetry), an
 library for the [OpenTelemetry (OTel)](https://opentelemetry.io/) support for Azugo framework.
 
 <!--more-->

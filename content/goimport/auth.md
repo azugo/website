@@ -8,7 +8,7 @@ gosource: "azugo.io/auth https://github.com/azugo/auth https://github.com/azugo/
 searchHidden: true
 ---
 
-This is the URL of the import path for [Azugo Auth](http://github.com/azugo/auth), an
+This is the URL of the import path for [Azugo Auth](https://github.com/azugo/auth), an
 authentication toolkit for the Azugo framework for OAuth 2.0 / OpenID Connect building blocks with
 PASETO v4.local tokens.
 

@@ -1,4 +1,4 @@
-FROM caddy:2.3.0-alpine
+FROM caddy:2.11.4-alpine
 
 COPY Caddyfile /etc/caddy/Caddyfile
 COPY public/ /srv/www

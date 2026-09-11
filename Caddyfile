@@ -5,14 +5,15 @@
 :80 {
   root * /srv/www
   encode zstd gzip
-  file_server
 
   header -Server
+
+  try_files {path} {path}/
+
+  file_server
 
   handle_errors {
     rewrite * /404.html
     file_server
   }
-
-  rewrite /azugo /azugo/
 }

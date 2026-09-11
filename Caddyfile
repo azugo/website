@@ -8,7 +8,7 @@
 
   header -Server
 
-  try_files {path} {path}/
+  try_files {path}/index.html {path}
 
   file_server
 

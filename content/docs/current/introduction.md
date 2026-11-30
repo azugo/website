@@ -75,4 +75,4 @@ This is the list of most commonly needed environment variables:
 * `SERVER_URLS` - List of URLs that server will listen on separated by semicolon (`;`), ex. `http://localhost:3000`. By default server will listen on `http://0.0.0.0:80/`.
 * `BASE_PATH` - If service will be hosted under subpath this will be used as base path for all routes.
 * `REVERSE_PROXY_TRUSTED_IPS` - list of trusted proxy server IP addresses or network masks separated by semicolon (`;`). By default only `127.0.0.1` is trusted.
-* `REVERSE_PROXY_LIMIT` - Number of chained reverse proxy servers trusted. By default only `1` reverse proxy is trusted.
+* `REVERSE_PROXY_LIMIT` - Number of chained reverse proxy servers trusted. By default only `1` reverse proxy is trusted; `0` ignores all `X-Forwarded-*` headers.
